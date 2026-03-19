@@ -131,7 +131,7 @@ p-value: <2e-16
 
 (ii) How would you interpret the beta coefficient from this regression?
          
-The beta coefficient represents how the phenotype changes for each copy of the minor allele of SNP rs1861. A positive beta value indicates that as you have an increased number of the minor allele, your phenotype is expected to be stronger (increased) by 0.97. The magnitude of the beta coefficient determines the strenght of the relationship between the minor allele and the phenotype.
+The beta coefficient represents how the phenotype changes for each copy of the major allele of SNP rs1861. A positive beta value indicates that as you have an increased number of the major allele, your phenotype is expected to be stronger (increased) by 0.97. The magnitude of the beta coefficient determines the strenght of the relationship between the major allele and the phenotype.
 
 (iii) Plot the scatterplot of phenotype versus the genotype of SNP rs1861. Add the regression line to the plot.
 
@@ -195,7 +195,7 @@ ggsave("./02_activities/data/assignment_plot_recessive.png", plot = plot_recessi
 AIC(model, model_recessive)
 ```
 
-The additive model fits better. Firstly, the intercept of the regression line for the additive model is near 0. If the minor allele is contributing to the phenotype, lacking the minor allele should have a phenotype strength near 0. In contrast, the intercept for the recessive model is around 0.5, which likely is a result of some heterozygotes in the "0" phenotype showing a phenotype, but this is not reflected in the recessive model. Secondly, the AIC value for the additive model (11276.91) is slightly lower than the recessive model (11291.74), indicating the additive model has a better fit to the data. Finally, the additive model has a higher R-squared value (0.0892) compared to the recessive model (0.08582), suggesting that the additive model explains more variance in the phenotype than the recessive model.
+The additive model fits better. Firstly, the intercept of the regression line for the additive model is near 0. If the major allele is contributing to the phenotype, lacking the major allele should have a phenotype strength near 0. In contrast, the intercept for the recessive model is around 0.5, which likely is a result of some heterozygotes in the "0" phenotype showing a phenotype, but this is not reflected in the recessive model. Secondly, the AIC value for the additive model (11276.91) is slightly lower than the recessive model (11291.74), indicating the additive model has a better fit to the data. Finally, the additive model has a higher R-squared value (0.0892) compared to the recessive model (0.08582), suggesting that the additive model explains more variance in the phenotype than the recessive model.
 
 ### Criteria
 
